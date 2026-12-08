@@ -164,7 +164,7 @@
       "session": "S18",
       "title": "Reinforcement Learning Fundamentals in Natural Language Processing",
       "category": "Lecture Slide",
-      "file": "slides/session_s18.pdf",
+      "file": "slides/Advanced NLP - Session 18 - Reinforcement Learning Fundamentals in NLP.pdf",
       "cmu_ref": "Lecture 16 – Reinforcement Learning I: Fundamentals (03/12)",
       "stanford_ref": "— (Not Covered in Stanford)"
     },
@@ -172,7 +172,7 @@
       "session": "S19",
       "title": "Post-Training with Human Feedback & Preference Alignment (RLHF & DPO)",
       "category": "Lecture Slide",
-      "file": "slides/session_s19.pdf",
+      "file": "slides/Advanced NLP - Session 19 - Post-Training Alignment RLHF & Direct Preference Optimization (DPO).pdf",
       "cmu_ref": "Lecture 17 – Reinforcement Learning II: Applications (03/17)",
       "stanford_ref": "Week 4, Thu – Post-training (RLHF, SFT, DPO)"
     },

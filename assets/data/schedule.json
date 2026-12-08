@@ -747,7 +747,7 @@
     "stanford_link": "",
     "ministry_topic": "Module 6: Reinforcement Learning in NLP – Foundations",
     "notes": "",
-    "slides_url": "slides/session_s18.pdf",
+    "slides_url": "slides/Advanced NLP - Session 18 - Reinforcement Learning Fundamentals in NLP.pdf",
     "papers": [
       {
         "title": "Deep Reinforcement Learning from Human Preferences",
@@ -796,7 +796,7 @@
     "stanford_link": "https://web.stanford.edu/class/cs224n/",
     "ministry_topic": "Module 6: Post-Training with Human Feedback (RLHF & DPO)",
     "notes": "",
-    "slides_url": "slides/session_s19.pdf",
+    "slides_url": "slides/Advanced NLP - Session 19 - Post-Training Alignment RLHF & Direct Preference Optimization (DPO).pdf",
     "papers": [
       {
         "title": "Training language models to follow instructions with human feedback (InstructGPT)",
