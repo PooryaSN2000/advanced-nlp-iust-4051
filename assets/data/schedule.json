@@ -819,33 +819,33 @@
     "day": "Monday",
     "type": "lecture",
     "type_title": "Lecture",
-    "title": "Language Model-Based Autonomous Agents, Function Calling & Tool Use (ReAct)",
+    "title": "KV Cache & Efficient LLM Inference",
     "presenter": "Mohammad Khaki",
-    "cmu_ref": "Lecture 18 – Language Model-Based Agents (03/19)",
-    "cmu_link": "https://cmu-l3.github.io/anlp-spring2026/#schedule",
-    "stanford_ref": "Week 5, Thu – Agents, Tool Use, and RAG (Part 2)",
-    "stanford_link": "https://web.stanford.edu/class/cs224n/",
-    "ministry_topic": "Module 9: Conversational Agents & Language Understanding",
+    "cmu_ref": "— (Not Covered in CMU)",
+    "cmu_link": "",
+    "stanford_ref": "— (Not Covered in Stanford)",
+    "stanford_link": "",
+    "ministry_topic": "Module 7: Efficient LLM Inference & Memory Optimization (KV Cache)",
     "notes": "",
     "slides_url": "slides/session_s20.pdf",
     "papers": [
       {
-        "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
-        "authors": "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao (ICLR 2023)",
-        "url": "https://arxiv.org/abs/2210.03629",
-        "source": "Stanford CS224N / CMU ANLP"
+        "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)",
+        "authors": "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica (SOSP 2023)",
+        "url": "https://arxiv.org/abs/2309.06180",
+        "source": "LLM Systems"
       },
       {
-        "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
-        "authors": "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli, Luke Zettlemoyer, Nicola Cancedda, Thomas Scialom (NeurIPS 2023)",
-        "url": "https://arxiv.org/abs/2302.04761",
-        "source": "Stanford CS224N / CMU ANLP"
+        "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+        "authors": "Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai (EMNLP 2023)",
+        "url": "https://arxiv.org/abs/2305.13245",
+        "source": "KV Cache Architecture"
       },
       {
-        "title": "World of Bits: An Open-Domain Platform for Web-Based Agents",
-        "authors": "Tianlin Shi, Andrej Karpathy, Linxi Fan, Jonathan O. Hernandez, Percy Liang (ICML 2017)",
-        "url": "https://proceedings.mlr.press/v70/shi17a.html",
-        "source": "CMU ANLP"
+        "title": "H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models",
+        "authors": "Zhenyu Zhang, Ying Sheng, Tianyi Zhou, Tianlong Chen, Lianmin Zheng, Ruisi Cai, Zhao Song, Yuandong Tian, Christopher Ré, Clark W. Barrett, Zhangyang Wang, Beidi Chen (NeurIPS 2023)",
+        "url": "https://arxiv.org/abs/2306.14048",
+        "source": "KV Cache Compression"
       }
     ]
   },
