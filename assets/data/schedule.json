@@ -827,7 +827,7 @@
     "stanford_link": "",
     "ministry_topic": "Module 7: Efficient LLM Inference & Memory Optimization (KV Cache)",
     "notes": "",
-    "slides_url": "slides/session_s20.pdf",
+    "slides_url": "slides/Advanced NLP - Session 20 - KV Cache.pdf",
     "papers": [
       {
         "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)",
