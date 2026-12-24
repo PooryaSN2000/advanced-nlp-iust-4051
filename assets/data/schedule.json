@@ -961,10 +961,28 @@
     ]
   },
   {
-    "id": "S24",
+    "id": "OFF",
     "week": 14,
     "date": "1405-09-30",
     "day": "Monday",
+    "type": "buffer",
+    "type_title": "No Class",
+    "title": "Class Cancelled (No Session Held)",
+    "presenter": "—",
+    "cmu_ref": "—",
+    "cmu_link": "",
+    "stanford_ref": "—",
+    "stanford_link": "",
+    "ministry_topic": "",
+    "notes": "No lecture session was held on Monday, 1405-09-30 due to class cancellation; remaining topics rescheduled accordingly.",
+    "slides_url": "",
+    "papers": []
+  },
+  {
+    "id": "S24",
+    "week": 15,
+    "date": "1405-10-05",
+    "day": "Saturday",
     "type": "lecture",
     "type_title": "Lecture",
     "title": "Mechanistic Interpretability, Safety, Bias & Adversarial Attacks in LLMs",
@@ -1000,8 +1018,8 @@
   {
     "id": "S25",
     "week": 15,
-    "date": "1405-10-05",
-    "day": "Saturday",
+    "date": "1405-10-07",
+    "day": "Monday",
     "type": "lecture",
     "type_title": "Lecture",
     "title": "Research Skills, ACL Experimental Design & Open Research Frontiers in NLP",
@@ -1027,24 +1045,6 @@
         "source": "Stanford CS224N"
       }
     ]
-  },
-  {
-    "id": "Extra",
-    "week": 15,
-    "date": "1405-10-07",
-    "day": "Monday",
-    "type": "buffer",
-    "type_title": "Extra Session",
-    "title": "Extra Session: Course Wrap-Up, Project Review & Office Hours",
-    "presenter": "Teaching Staff",
-    "cmu_ref": "—",
-    "cmu_link": "",
-    "stanford_ref": "—",
-    "stanford_link": "",
-    "ministry_topic": "Course Wrap-Up, Project Review & Office Hours",
-    "notes": "Extra session dedicated to student project evaluations, Q&A, and comprehensive final review prior to exams.",
-    "slides_url": "",
-    "papers": []
   },
   {
     "id": "FINAL",
