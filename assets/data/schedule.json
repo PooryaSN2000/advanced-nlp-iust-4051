@@ -856,7 +856,7 @@
     "day": "Saturday",
     "type": "lecture",
     "type_title": "Lecture",
-    "title": "Model Quantization (AWQ, GPTQ, FP8/INT4) & Efficient Inference",
+    "title": "Speculative Decoding & Model Quantization (AWQ, GPTQ, FP8/INT4)",
     "presenter": "Mohammad Khaki",
     "cmu_ref": "Lecture 19 – Quantization (03/26) - Lecture 20 – Parallelism and Distributed Training (03/31)",
     "cmu_link": "https://cmu-l3.github.io/anlp-spring2026/#schedule",
@@ -864,7 +864,7 @@
     "stanford_link": "",
     "ministry_topic": "Module 7: Compute-Optimal Training & Weight Quantization",
     "notes": "",
-    "slides_url": "slides/session_s21.pdf",
+    "slides_url": "slides/Advanced NLP - Session 21 - Speculative Decoding & Quantization.pdf",
     "papers": [
       {
         "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
@@ -901,7 +901,7 @@
     "stanford_link": "",
     "ministry_topic": "Module 9: Process Supervision & Test-Time Compute Scaling",
     "notes": "",
-    "slides_url": "slides/session_s22.pdf",
+    "slides_url": "slides/Advanced NLP - Session 22 - Test Time Scaling.pdf",
     "papers": [
       {
         "title": "Let's Verify Step by Step (PRM800K & Process Supervision)",
@@ -938,7 +938,7 @@
     "stanford_link": "",
     "ministry_topic": "Module 7: Scalable LLM Architectures (MoE & FlashAttention)",
     "notes": "",
-    "slides_url": "slides/session_s23.pdf",
+    "slides_url": "slides/Advanced NLP - Session 23 - Mixture of Experts (MoE) & Efficient Attention.pdf",
     "papers": [
       {
         "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",

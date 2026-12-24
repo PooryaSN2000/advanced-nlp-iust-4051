@@ -186,9 +186,9 @@
     },
     {
       "session": "S21",
-      "title": "Model Quantization (AWQ, GPTQ, FP8/INT4) & Efficient Inference",
+      "title": "Speculative Decoding & Model Quantization (AWQ, GPTQ, FP8/INT4)",
       "category": "Lecture Slide",
-      "file": "slides/session_s21.pdf",
+      "file": "slides/Advanced NLP - Session 21 - Speculative Decoding & Quantization.pdf",
       "cmu_ref": "Lecture 19 – Quantization (03/26) - Lecture 20 – Parallelism and Distributed Training (03/31)",
       "stanford_ref": "— (Not Covered in Stanford)"
     },
@@ -196,7 +196,7 @@
       "session": "S22",
       "title": "Process Supervision & Test-Time Compute Scaling",
       "category": "Lecture Slide",
-      "file": "slides/session_s22.pdf",
+      "file": "slides/Advanced NLP - Session 22 - Test Time Scaling.pdf",
       "cmu_ref": "Lecture 23 – Test-Time Scaling (04/14)",
       "stanford_ref": "—"
     },
@@ -204,7 +204,7 @@
       "session": "S23",
       "title": "Mixture of Experts (MoE) & Efficient Attention (FlashAttention-2)",
       "category": "Lecture Slide",
-      "file": "slides/session_s23.pdf",
+      "file": "slides/Advanced NLP - Session 23 - Mixture of Experts (MoE) & Efficient Attention.pdf",
       "cmu_ref": "Lecture 21 – Mixture of Experts (04/02) + Lecture 22 – Scaling Sequence Length",
       "stanford_ref": "— (Not Covered in Stanford)"
     },
