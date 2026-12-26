@@ -993,7 +993,7 @@
     "stanford_link": "https://web.stanford.edu/class/cs224n/",
     "ministry_topic": "Module 4: Safety, Privacy & Bias / Module 5: Qualitative Evaluation",
     "notes": "",
-    "slides_url": "slides/session_s24.pdf",
+    "slides_url": "slides/Advanced NLP - Session 24 - Interpretability.pdf",
     "papers": [
       {
         "title": "Towards Monosemanticity: Decomposing Language Models With Dictionary Learning",
