@@ -169,6 +169,14 @@
       "stanford_ref": "— (Not Covered in Stanford)"
     },
     {
+      "session": "Q3",
+      "title": "Quiz 3 Exam Paper (Covers Sessions S12–S17: Reasoning & Planning, RAG, VLMs, LLM Evaluation, GNNs & Knowledge Graphs)",
+      "category": "Exam / Quiz",
+      "file": "slides/Advanced NLP Exam 3.pdf",
+      "cmu_ref": "—",
+      "stanford_ref": "—"
+    },
+    {
       "session": "S19",
       "title": "Post-Training with Human Feedback & Preference Alignment (RLHF & DPO)",
       "category": "Lecture Slide",
