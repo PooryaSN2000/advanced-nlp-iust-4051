@@ -53,11 +53,11 @@
             <span class="pill-badge primary">M.Sc. Advanced NLP</span>
             <span class="pill-badge term">Semester 4051</span>
             <span class="pill-badge">45% Course Weight</span>
-            <span class="pill-badge">Phases 1&ndash;3 Released</span>
+            <span class="pill-badge">Phases 1&ndash;4 Released</span>
           </div>
           <h1 class="section-title" style="margin-bottom: 0.55rem;">Course Project: Multi-Hop QA with RAG &amp; GraphRAG</h1>
           <p style="font-size: 0.98rem; color: var(--text-secondary); line-height: 1.65; max-width: 760px; margin: 0;">
-            Build and evaluate an end-to-end multi-hop question answering pipeline across dense retrieval, BM25 + RRF hybrid fusion, Silver Knowledge Graph traversal (GraphRAG), and multi-hop reasoning on Kaggle Dual T4 GPUs.
+            Build and evaluate an end-to-end multi-hop question answering pipeline across dense retrieval, BM25 + RRF hybrid fusion, Silver Knowledge Graph traversal (GraphRAG), and query decomposition with paired bootstrap statistical evaluation on Kaggle Dual T4 GPUs.
           </p>
           <nav class="project-inline-nav" aria-label="Project sections">
             <a href="#resources">Files &amp; Resources</a>
@@ -72,16 +72,16 @@
         <section id="resources" class="project-section project-section--first">
           <div class="project-section-head">
             <h2 class="project-section-title"><span class="project-section-num">01</span> Files &amp; Resources</h2>
-            <p class="project-section-sub">Handout specifications currently cover Phases 1&ndash;3</p>
+            <p class="project-section-sub">Handout specifications currently cover Phases 1&ndash;4</p>
           </div>
 
           <div class="minimal-resource-grid">
-            <a href="project/handout.pdf" target="_blank" rel="noopener" download="Advanced_NLP_Project_Handout_Phases1_3.pdf" class="minimal-resource-card">
+            <a href="project/handout.pdf" target="_blank" rel="noopener" download="Advanced_NLP_Project_Handout_Phases1_4.pdf" class="minimal-resource-card">
               <div>
-                <div class="minimal-resource-title">Project Handout (Phases 1&ndash;3)</div>
-                <div class="minimal-resource-meta">Full specifications, math formulas &amp; Phase 3 KG guide</div>
+                <div class="minimal-resource-title">Project Handout (Phases 1&ndash;4)</div>
+                <div class="minimal-resource-meta">Full specs, math formulas, Phase 3 KG &amp; Phase 4 decomposition</div>
               </div>
-              <span class="minimal-resource-action">PDF &middot; 304 KB &#8595;</span>
+              <span class="minimal-resource-action">PDF &middot; 324 KB &#8595;</span>
             </a>
 
             <a href="project/silver_kg.jsonl" target="_blank" rel="noopener" download="silver_kg.jsonl" class="minimal-resource-card minimal-resource-card--highlight">
@@ -182,31 +182,34 @@
                     <a href="https://t.me/pooryasn" target="_blank" rel="noopener" style="font-size: 0.79rem;">@pooryasn</a>
                   </td>
                 </tr>
-                <tr style="background: rgba(2, 132, 199, 0.04);">
-                  <td>
-                    <strong style="color: var(--accent-primary);">Phase 3</strong>
-                    <div><span class="badge badge-head" style="font-size: 0.68rem; margin-top: 3px;">Active</span></div>
-                  </td>
+                <tr>
+                  <td><strong>Phase 3</strong></td>
                   <td>
                     <strong>Knowledge Graph &amp; GraphRAG</strong>
                     <div style="font-size: 0.79rem; color: var(--text-muted); margin-top: 2px;">LLM triple extraction on 200 passages, groundedness filter, <i>k</i>-hop BFS with provenance on <code>silver_kg.jsonl</code> &amp; RRF fusion</div>
                   </td>
-                  <td><strong style="color: var(--accent-primary);">Fri, 1405-09-20 (23:59)</strong></td>
+                  <td>Fri, 1405-09-20 (23:59)</td>
                   <td><span style="color: var(--text-muted);">To be announced</span></td>
                   <td>
                     Maryam Mortazavi Nik<br>
                     <a href="https://t.me/thisisnikk" target="_blank" rel="noopener" style="font-size: 0.79rem;">@thisisnikk</a>
                   </td>
                 </tr>
-                <tr>
-                  <td><strong>Phase 4</strong></td>
+                <tr style="background: rgba(2, 132, 199, 0.04);">
                   <td>
-                    <strong>Multi-Hop Routing &amp; Final Evaluation</strong>
-                    <div style="font-size: 0.79rem; color: var(--text-muted); margin-top: 2px;">Adaptive routing, iterative reasoning, query reformulation &amp; hidden evaluation</div>
+                    <strong style="color: var(--accent-primary);">Phase 4</strong>
+                    <div><span class="badge badge-head" style="font-size: 0.68rem; margin-top: 3px;">Active</span></div>
                   </td>
+                  <td>
+                    <strong>Query Decomposition &amp; Statistical Evaluation</strong>
+                    <div style="font-size: 0.79rem; color: var(--text-muted); margin-top: 2px;">One-shot decomposition (up to 3 sub-questions), hybrid retrieval + RRF fusion (<code>include_original=true</code>), paired bootstrap 95% CI on <code>dev</code> &amp; <code>hidden</code> predictions</div>
+                  </td>
+                  <td><strong style="color: var(--accent-primary);">Fri, 1405-10-25 (23:59)</strong></td>
                   <td><span style="color: var(--text-muted);">To be announced</span></td>
-                  <td><span style="color: var(--text-muted);">To be announced</span></td>
-                  <td><span style="color: var(--text-muted);">To be announced</span></td>
+                  <td>
+                    Mohammad Khaki<br>
+                    <a href="https://t.me/khaki_mim" target="_blank" rel="noopener" style="font-size: 0.79rem;">@khaki_mim</a>
+                  </td>
                 </tr>
                 <tr>
                   <td><strong>Phase 5</strong></td>
@@ -259,27 +262,34 @@
               </div>
             </div>
 
-            <div class="minimal-panel" style="padding: 1rem; border-color: var(--accent-primary);">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
-                <strong style="font-size: 0.92rem; color: var(--accent-primary);">Phase 3: Knowledge Graph &amp; GraphRAG</strong>
-                <span class="badge badge-head" style="font-size: 0.7rem;">Active</span>
+            <div class="minimal-panel" style="padding: 1rem;">
+              <div style="display: flex; justify-content: space-between; margin-bottom: 0.35rem;">
+                <strong style="font-size: 0.92rem;">Phase 3: Knowledge Graph &amp; GraphRAG</strong>
+                <span style="font-size: 0.78rem; color: var(--text-muted);">Released</span>
               </div>
               <p style="font-size: 0.83rem; color: var(--text-secondary); margin: 0 0 0.65rem; line-height: 1.5;">
                 LLM triple extraction on 200 passages, groundedness filter, <i>k</i>-hop BFS with provenance on <code>silver_kg.jsonl</code> &amp; RRF fusion.
               </p>
               <div style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.6;">
-                <div><strong>Due:</strong> <strong style="color: var(--text-primary);">Fri, 1405-09-20 (23:59)</strong></div>
+                <div><strong>Due:</strong> Fri, 1405-09-20 (23:59)</div>
                 <div><strong>Defense:</strong> To be announced</div>
                 <div><strong>Lead TA:</strong> Maryam Mortazavi Nik (<a href="https://t.me/thisisnikk" target="_blank" rel="noopener">@thisisnikk</a>)</div>
               </div>
             </div>
 
-            <div class="minimal-panel" style="padding: 1rem;">
-              <strong style="font-size: 0.92rem; display: block; margin-bottom: 0.35rem;">Phase 4: Multi-Hop Routing &amp; Final Evaluation</strong>
-              <p style="font-size: 0.83rem; color: var(--text-secondary); margin: 0 0 0.5rem; line-height: 1.5;">
-                Adaptive routing, iterative reasoning, query reformulation &amp; hidden evaluation.
+            <div class="minimal-panel" style="padding: 1rem; border-color: var(--accent-primary);">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
+                <strong style="font-size: 0.92rem; color: var(--accent-primary);">Phase 4: Query Decomposition &amp; Statistical Evaluation</strong>
+                <span class="badge badge-head" style="font-size: 0.7rem;">Active</span>
+              </div>
+              <p style="font-size: 0.83rem; color: var(--text-secondary); margin: 0 0 0.65rem; line-height: 1.5;">
+                One-shot decomposition (up to 3 sub-questions), hybrid retrieval + RRF fusion (<code>include_original=true</code>), paired bootstrap 95% CI on <code>dev</code> &amp; <code>hidden</code> predictions.
               </p>
-              <div style="font-size: 0.8rem; color: var(--text-muted);">Due, defense &amp; Lead TA: To be announced</div>
+              <div style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.6;">
+                <div><strong>Due:</strong> <strong style="color: var(--text-primary);">Fri, 1405-10-25 (23:59)</strong></div>
+                <div><strong>Defense:</strong> To be announced</div>
+                <div><strong>Lead TA:</strong> Mohammad Khaki (<a href="https://t.me/khaki_mim" target="_blank" rel="noopener">@khaki_mim</a>)</div>
+              </div>
             </div>
 
             <div class="minimal-panel" style="padding: 1rem;">
@@ -289,7 +299,7 @@
           </div>
 
           <p class="minimal-note">
-            Phase 1 oral defense check-ins run jointly with Phase 2 during <strong>Dec 2&ndash;4, 2026 (Wed&ndash;Fri, 1405-09-11 to 1405-09-13)</strong>. Phase 3 oral defense slots and Phase 4&ndash;5 schedules will be announced via official course channels.
+            Phase 1 oral defense check-ins run jointly with Phase 2 during <strong>Dec 2&ndash;4, 2026 (Wed&ndash;Fri, 1405-09-11 to 1405-09-13)</strong>. Phase 3 and Phase 4 oral defense slots and Phase 5 details will be announced via official course channels.
           </p>
         </section>
 
@@ -316,7 +326,7 @@
               <div class="mentor-avatar-fallback" style="background: var(--accent-primary);">H</div>
               <div>
                 <div style="font-weight: 700; color: var(--text-primary); font-size: 0.92rem;">Mohammad Amin Haeri</div>
-                <div style="font-size: 0.78rem; color: var(--text-secondary);">Phase 1 Lead</div>
+                <div style="font-size: 0.78rem; color: var(--text-secondary);">Senior Project Lead &middot; Phase 1 Lead</div>
                 <div style="font-size: 0.76rem; margin-top: 2px;"><a href="https://t.me/RST_LSS" target="_blank" rel="noopener">@RST_LSS</a></div>
               </div>
             </div>
@@ -327,7 +337,7 @@
               </div>
               <div>
                 <div style="font-weight: 700; color: var(--text-primary); font-size: 0.92rem;">Maryam Mortazavi Nik</div>
-                <div style="font-size: 0.78rem; color: var(--accent-primary); font-weight: 600;">Phase 3 Lead</div>
+                <div style="font-size: 0.78rem; color: var(--text-secondary);">Phase 3 Lead</div>
                 <div style="font-size: 0.76rem; margin-top: 2px;"><a href="https://t.me/thisisnikk" target="_blank" rel="noopener">@thisisnikk</a></div>
               </div>
             </div>
@@ -338,7 +348,7 @@
               </div>
               <div>
                 <div style="font-weight: 700; color: var(--text-primary); font-size: 0.92rem;">Mohammad Khaki</div>
-                <div style="font-size: 0.78rem; color: var(--text-secondary);">Project Mentor &amp; TA</div>
+                <div style="font-size: 0.78rem; color: var(--accent-primary); font-weight: 600;">Phase 4 Lead</div>
                 <div style="font-size: 0.76rem; margin-top: 2px;"><a href="https://t.me/khaki_mim" target="_blank" rel="noopener">@khaki_mim</a></div>
               </div>
             </div>
